@@ -1,0 +1,72 @@
+
+/* Hustle Component Styles */
+
+.hustle-card {
+  background: white;
+  border-radius: 2.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05), 0 10px 10px -5px rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hustle-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 25px 30px -5px rgba(79, 70, 229, 0.08);
+}
+
+.glass-nav {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.5);
+}
+
+.hustle-button {
+  background: linear-gradient(135deg, var(--hustle-indigo) 0%, var(--hustle-indigo-dark) 100%);
+  color: white;
+  border-radius: 1.25rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: all 0.2s ease;
+  box-shadow: 0 10px 15px -3px rgba(79, 70, 229, 0.3);
+}
+
+.hustle-button:active {
+  transform: scale(0.96);
+}
+
+.nav-active-pill {
+  position: relative;
+  color: var(--hustle-indigo) !important;
+}
+
+.nav-active-pill::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 4px;
+  background: var(--hustle-indigo);
+  border-radius: 2px;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1;
+}

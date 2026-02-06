@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FINCLUDE",
+  "description": "Inclusive financial platform for Kenyan youth and rural traders, focusing on accessibility, education, and safe loan simulation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
